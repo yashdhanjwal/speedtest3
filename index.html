@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">Internet Speed Test</div>
+    </header>
+
+    <main>
+        <div class="speed-test-container">
+            <div class="speed-gauges">
+                <div class="gauge-container">
+                    <div class="gauge-label">Download</div>
+                    <div class="gauge" id="download-gauge">
+                        <div class="gauge-value" id="download-value">0</div>
+                        <div class="gauge-unit">Mbps</div>
+                    </div>
+                </div>
+                <div class="gauge-container">
+                    <div class="gauge-label">Upload</div>
+                    <div class="gauge" id="upload-gauge">
+                        <div class="gauge-value" id="upload-value">0</div>
+                        <div class="gauge-unit">Mbps</div>
+                    </div>
+                </div>
+            </div>
+            <div class="start-button-container">
+                <button id="start-btn">Go</button>
+            </div>
+            <div class="speed-metrics">
+                <div class="metric-container">
+                    <div class="metric-label">Ping</div>
+                    <div class="metric-value"><span id="ping-value">--</span> ms</div>
+                </div>
+                <div class="metric-container">
+                    <div class="metric-label">Jitter</div>
+                    <div class="metric-value"><span id="jitter-value">--</span> ms</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Internet Speed Test</p>
+    </footer>
+
+    <script src="speedtest.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --primary-color: #00aaff;
+    --gauge-bg-color: #2c2c2c;
+    --gauge-border-color: #444444;
+    --button-bg-color: #0088cc;
+    --button-hover-bg-color: #00aaff;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 1rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.speed-test-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.speed-gauges {
+    display: flex;
+    gap: 2rem;
+}
+
+.gauge-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.gauge-label {
+    font-size: 1rem;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.gauge {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: var(--gauge-bg-color);
+    border: 5px solid var(--gauge-border-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gauge-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.gauge-unit {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.start-button-container {
+    margin: 1rem 0;
+}
+
+#start-btn {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: var(--button-bg-color);
+    border: none;
+    color: var(--text-color);
+    font-size: 2.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#start-btn:hover {
+    background-color: var(--button-hover-bg-color);
+}
+
+.speed-metrics {
+    display: flex;
+    gap: 4rem;
+}
+
+.metric-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.metric-label {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.metric-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+footer {
+    padding: 1rem;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
