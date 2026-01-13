@@ -3,37 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Internet Speed Test</title>
+    <title>Yash Dhanjwal Speed Test</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <div class="logo">Internet Speed Test</div>
+        <div class="logo">yash dhanjwal</div>
+        <div class="header-links">
+            <a href="#">tools24.yashdhanjwal.com</a>
+        </div>
     </header>
 
     <main>
         <div class="speed-test-container">
-            <div class="speed-gauges">
-                <div class="gauge-container">
+            <div class="speed-test-header">
+                <h1>Internet Speed Test</h1>
+                <p>Check your internet speed in seconds.</p>
+            </div>
+            <div class="speed-test-gauges">
+                <div class="gauge-container download-gauge">
                     <div class="gauge-label">Download</div>
-                    <div class="gauge" id="download-gauge">
+                    <div class="gauge">
                         <div class="gauge-value" id="download-value">0</div>
                         <div class="gauge-unit">Mbps</div>
                     </div>
                 </div>
-                <div class="gauge-container">
+                <div class="gauge-container upload-gauge">
                     <div class="gauge-label">Upload</div>
-                    <div class="gauge" id="upload-gauge">
+                    <div class="gauge">
                         <div class="gauge-value" id="upload-value">0</div>
                         <div class="gauge-unit">Mbps</div>
                     </div>
                 </div>
             </div>
             <div class="start-button-container">
-                <button id="start-btn">Go</button>
+                <button id="start-btn">
+                    <svg viewBox="0 0 24 24" width="48" height="48">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
             </div>
-            <div class="speed-metrics">
+            <div class="speed-test-metrics">
                 <div class="metric-container">
                     <div class="metric-label">Ping</div>
                     <div class="metric-value"><span id="ping-value">--</span> ms</div>
@@ -42,12 +53,16 @@
                     <div class="metric-label">Jitter</div>
                     <div class="metric-value"><span id="jitter-value">--</span> ms</div>
                 </div>
+                <div class="metric-container">
+                    <div class="metric-label">Server</div>
+                    <div class="metric-value" id="server-value">--</div>
+                </div>
             </div>
         </div>
     </main>
 
     <footer>
-        <p>&copy; 2024 Internet Speed Test</p>
+        <p>&copy; 2024 Yash Dhanjwal</p>
     </footer>
 
     <script src="speedtest.js"></script>
