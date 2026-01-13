@@ -1,11 +1,11 @@
 :root {
-    --bg-color: #1a1a1a;
-    --text-color: #ffffff;
-    --primary-color: #00aaff;
-    --gauge-bg-color: #2c2c2c;
-    --gauge-border-color: #444444;
-    --button-bg-color: #0088cc;
-    --button-hover-bg-color: #00aaff;
+    --bg-color: #ffffff;
+    --text-color: #5f6368;
+    --primary-color: #1a73e8;
+    --gauge-bg-color: #f1f3f4;
+    --gauge-arc-color: #1a73e8;
+    --button-bg-color: #1a73e8;
+    --button-hover-bg-color: #1867cf;
 }
 
 body {
@@ -20,12 +20,23 @@ body {
 }
 
 header {
-    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #e0e0e0;
 }
 
 .logo {
     font-size: 1.5rem;
     font-weight: 700;
+    color: #202124;
+}
+
+.header-links a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
 }
 
 main {
@@ -43,44 +54,49 @@ main {
     gap: 2rem;
 }
 
-.speed-gauges {
+.speed-test-header h1 {
+    font-size: 2.5rem;
+    color: #202124;
+    margin-bottom: 0.5rem;
+}
+
+.speed-test-header p {
+    font-size: 1.2rem;
+}
+
+.speed-test-gauges {
     display: flex;
-    gap: 2rem;
+    gap: 4rem;
 }
 
 .gauge-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.5rem;
+    gap: 1rem;
 }
 
 .gauge-label {
-    font-size: 1rem;
-    font-weight: 300;
+    font-size: 1.2rem;
+    font-weight: 500;
     text-transform: uppercase;
 }
 
 .gauge {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    background-color: var(--gauge-bg-color);
-    border: 5px solid var(--gauge-border-color);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    width: 200px;
+    height: 100px;
+    position: relative;
+    overflow: hidden;
 }
 
 .gauge-value {
-    font-size: 2.5rem;
+    font-size: 3rem;
     font-weight: 700;
+    color: #202124;
 }
 
 .gauge-unit {
-    font-size: 1rem;
-    font-weight: 300;
+    font-size: 1.2rem;
 }
 
 .start-button-container {
@@ -88,23 +104,27 @@ main {
 }
 
 #start-btn {
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
     background-color: var(--button-bg-color);
     border: none;
-    color: var(--text-color);
-    font-size: 2.5rem;
-    font-weight: 700;
     cursor: pointer;
     transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #start-btn:hover {
     background-color: var(--button-hover-bg-color);
 }
 
-.speed-metrics {
+#start-btn svg {
+    fill: #ffffff;
+}
+
+.speed-test-metrics {
     display: flex;
     gap: 4rem;
 }
@@ -117,16 +137,25 @@ main {
 
 .metric-label {
     font-size: 1rem;
-    font-weight: 300;
 }
 
 .metric-value {
     font-size: 1.5rem;
-    font-weight: 700;
+    font-weight: 500;
+    color: #202124;
 }
 
 footer {
     padding: 1rem;
-    font-size: 0.8rem;
-    opacity: 0.7;
+    font-size: 0.9rem;
+    border-top: 1px solid #e0e0e0;
+}
+
+.running {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
 }
